@@ -1,0 +1,8 @@
+{
+  "name": "Fashion 穿搭",
+  "description": "A digital wardrobe and AI stylist application for managing clothes and creating virtual outfits.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
